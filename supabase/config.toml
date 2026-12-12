@@ -1,0 +1,11 @@
+# Supabase CLI project identity for the isolated Boostora workspace.
+project_id = "boostora"
+
+[functions.admin-provider-catalog]
+verify_jwt = true
+
+[functions.sync-provider-status]
+verify_jwt = true
+
+[functions.process-provider-run]
+verify_jwt = false
